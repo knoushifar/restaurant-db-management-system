@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Database dumps / local exports
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
